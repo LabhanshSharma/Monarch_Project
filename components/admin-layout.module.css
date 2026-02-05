@@ -1,0 +1,122 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--color-neutral-2);
+}
+
+.sidebar {
+  width: 260px;
+  background: var(--color-neutral-12);
+  color: white;
+  padding: var(--space-6) 0;
+  position: fixed;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 0 var(--space-5);
+  margin-bottom: var(--space-7);
+  color: white;
+  text-decoration: none;
+}
+
+.logoIcon {
+  width: 32px;
+  height: 32px;
+  color: var(--color-accent-9);
+}
+
+.logoText {
+  font:
+    700 var(--font-size-3) "Poppins",
+    sans-serif;
+  background: var(--color-brand-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: 0 var(--space-3);
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  border-radius: var(--radius-3);
+  transition: all 0.2s var(--ease);
+  font-weight: 500;
+}
+
+.navLink:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.navLinkActive {
+  background: var(--color-brand-gradient);
+  color: white;
+}
+
+.navIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.logoutButton {
+  margin-top: auto;
+  padding: var(--space-3) var(--space-4);
+  background: rgba(255, 255, 255, 0.1);
+  border: none;
+  color: white;
+  cursor: pointer;
+  border-radius: var(--radius-3);
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-weight: 500;
+  transition: all 0.2s var(--ease);
+  width: calc(100% - var(--space-6));
+  margin-left: var(--space-3);
+}
+
+.logoutButton:hover {
+  background: var(--color-error-9);
+}
+
+.main {
+  flex: 1;
+  margin-left: 260px;
+  padding: var(--space-6);
+}
+
+.header {
+  background: white;
+  padding: var(--space-5) var(--space-6);
+  border-radius: var(--radius-4);
+  margin-bottom: var(--space-6);
+  box-shadow: var(--shadow-1);
+}
+
+.headerTitle {
+  font:
+    600 var(--font-size-5) "Poppins",
+    sans-serif;
+  color: var(--color-neutral-12);
+  margin: 0;
+}
+
+.content {
+  /* Content area */
+}

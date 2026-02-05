@@ -1,0 +1,192 @@
+.footer {
+  background: var(--color-neutral-12);
+  color: var(--color-neutral-1);
+  padding: var(--space-9) 0 var(--space-4);
+  position: relative;
+  overflow: hidden;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--color-brand-gradient);
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--space-6);
+}
+
+.topSection {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: var(--space-8);
+  margin-bottom: var(--space-8);
+  padding-bottom: var(--space-8);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.brandColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  color: white;
+  text-decoration: none;
+}
+
+.logoIcon {
+  width: 32px;
+  height: 32px;
+  color: var(--color-accent-9);
+}
+
+.logoText {
+  font:
+    700 var(--font-size-4) "Poppins",
+    sans-serif;
+  background: var(--color-brand-gradient);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.tagline {
+  font: var(--font-accent);
+  color: var(--color-brand-indigo);
+  margin-top: var(--space-2);
+}
+
+.description {
+  color: var(--color-neutral-4);
+  line-height: 1.6;
+}
+
+.socialLinks {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.socialLink {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: var(--radius-3);
+  color: white;
+  transition: all 0.2s var(--ease);
+}
+
+.socialLink:hover {
+  background: var(--color-accent-9);
+  transform: translateY(-2px);
+}
+
+.socialIcon {
+  width: 20px;
+  height: 20px;
+}
+
+.column h3 {
+  font-size: var(--font-size-2);
+  font-weight: 600;
+  margin-bottom: var(--space-4);
+  color: white;
+}
+
+.linkList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.linkList a {
+  color: var(--color-neutral-4);
+  text-decoration: none;
+  transition: color 0.2s var(--ease);
+}
+
+.linkList a:hover {
+  color: var(--color-accent-9);
+}
+
+.bottomSection {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: var(--space-4);
+  color: var(--color-neutral-5);
+  font-size: var(--font-size-0);
+}
+
+.copyright {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.legalLinks {
+  display: flex;
+  gap: var(--space-4);
+  align-items: center;
+}
+
+.termsButton {
+  background: var(--color-brand-gradient);
+  color: white;
+  padding: var(--space-2) var(--space-4);
+  border-radius: var(--radius-2);
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s var(--ease);
+  font-size: var(--font-size-0);
+}
+
+.termsButton:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-2);
+}
+
+.privacyLink {
+  color: var(--color-neutral-5);
+  text-decoration: none;
+  transition: color 0.2s var(--ease);
+}
+
+.privacyLink:hover {
+  color: var(--color-accent-9);
+}
+
+@media (max-width: 768px) {
+  .topSection {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+
+  .bottomSection {
+    flex-direction: column;
+    gap: var(--space-4);
+    text-align: center;
+  }
+
+  .legalLinks {
+    flex-direction: column;
+    gap: var(--space-3);
+  }
+}
