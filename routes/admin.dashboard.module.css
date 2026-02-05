@@ -1,0 +1,124 @@
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: var(--space-5);
+  margin-bottom: var(--space-7);
+}
+
+.statCard {
+  background: white;
+  padding: var(--space-5);
+  border-radius: var(--radius-4);
+  box-shadow: var(--shadow-2);
+}
+
+.statHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-3);
+}
+
+.statLabel {
+  font-size: var(--font-size-0);
+  color: var(--color-neutral-10);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.statIcon {
+  width: 40px;
+  height: 40px;
+  padding: var(--space-2);
+  background: var(--color-accent-3);
+  color: var(--color-accent-9);
+  border-radius: var(--radius-3);
+}
+
+.statValue {
+  font-size: var(--font-size-6);
+  font-weight: 700;
+  color: var(--color-neutral-12);
+}
+
+.activitySection {
+  background: white;
+  padding: var(--space-6);
+  border-radius: var(--radius-4);
+  box-shadow: var(--shadow-2);
+}
+
+.sectionTitle {
+  font:
+    600 var(--font-size-3) "Poppins",
+    sans-serif;
+  color: var(--color-neutral-12);
+  margin: 0 0 var(--space-5) 0;
+}
+
+.activityList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.activityItem {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-3);
+  border-radius: var(--radius-3);
+  background: var(--color-neutral-2);
+}
+
+.activityIcon {
+  width: 36px;
+  height: 36px;
+  padding: var(--space-2);
+  background: var(--color-brand-gradient);
+  color: white;
+  border-radius: var(--radius-round);
+  flex-shrink: 0;
+}
+
+.activityContent {
+  flex: 1;
+}
+
+.activityText {
+  color: var(--color-neutral-11);
+  margin-bottom: var(--space-1);
+}
+
+.activityTime {
+  font-size: var(--font-size-0);
+  color: var(--color-neutral-9);
+}
+
+.quickActions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.actionButton {
+  background: var(--color-brand-gradient);
+  color: white;
+  padding: var(--space-4);
+  border-radius: var(--radius-4);
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s var(--ease);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+}
+
+.actionButton:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-3);
+}
